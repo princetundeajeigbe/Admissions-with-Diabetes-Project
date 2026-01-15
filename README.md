@@ -8,6 +8,9 @@
 - [Data Cleaning/Preparation](data-cleaning/prepration)
 - [Exploratory Data Analysis](exploratory-data-analysis)
 - [Data Analysis](data-analysis)
+- [Results and Findings](results-and-findings)
+- [Reccomendations](reccomendations)
+- [Limitations](limitations)
 
 
 ### Project Overview
