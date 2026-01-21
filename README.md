@@ -14,10 +14,10 @@
 
 
 ### Project Overview
-This project looks to analyse data of hospital admissions of patients with diabetes within a three week time frame, their comorbidities, duration of illness, adherence to medication, intervention and overall outcomes, to identify patterns and trends to enhance future patients care and otimise delivery systems.
+This project looks to analyse data of hospital admissions of patients with diabetes within a three week time frame, their comorbidities, duration of illness, adherence to medication, interventions, availability of health insurance scheme and overall outcomes to identify patterns and trends to enhance future patients' care and optimise delivery systems.
 
 ### Data Sources
-Medical admissions from UTH within a three weeks timeframe containing  detailed information about patients admitted with diabetes
+Medical admissions from a University Teaching Hospital in Nigeria within a three weeks timeframe containing  detailed information about patients admitted with diabetes.
 
 ### Tools
 - Excel - Data cleaning
@@ -25,7 +25,7 @@ Medical admissions from UTH within a three weeks timeframe containing  detailed 
 - Power Bi - Creating Data visualisations
 
 ### Data Cleaning and Preparation
-In the initial data preparation stage, the following steps where carried out
+In the initial data preparation stage, the following steps where carried out:
 - Backup of original data file
 - Data loading and inspection
 - Handling of missing values
@@ -38,14 +38,13 @@ In the initial data preparation stage, the following steps where carried out
 
  1. What is the total number of patients admitted with Diabetes?
  2. What type of Diabetes is more common?
- 3. Which gender and age group is most affected?
- 4. What is the duration of illness?
- 5. Which complications are present and which is the most common amongst patients?
- 6. Which patients adhere to medications?
- 7. Average length of hospital stay
- 8. HBA1C value and outcomes
- 10.Commonest type of insulin therapy used
- 11. Any relation between any of the above with outcome of management.
+ 3. Which sex and age group is more affected?
+ 4. Which complications are present and which is the most common amongst patients?
+ 5. Which group of patients adhere to medications?
+ 6. How long are patients usually admitted for?
+ 7. What type of Oral Antidiabetics is commonly used in managing patients
+ 8. What type of insulin is commonly used in managing patients?
+    
 
 ### Data Analysis
 Some interesting codes worked with include
@@ -90,18 +89,21 @@ Duration of DM = if('jUTH DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes]<6, "<
 
 ### Results and Findings
 The analysis results are summarised as follows:
-- A total number of 28 patients having diabetes were admitted within the time frame of which 19 were women and 9 men.
-- Type 2 Diabetes was more common amongst the patient with only one patient presenting with Type 1 diabetes.
-- More women presented than men during thing time frame.And 14 out of the 28patient had age >65years, 9patients were between 45 and 65years with only 5patients being 45years and below.
-- Amongst the selected complications ( hypertension, previous stroke, chronic kidney disease and heart failure) hypertension was the commonest complication found in all patient with any of the complication of interest and found in 21 of the patients.Chronice kidney disease is the least common complication found amongst none of the patients. 5 patients had a history of previous stroke while only 1 patient had heart failure.
--  Women adhere more to medications than men adherenece is noticed more among patients less than 45years of age.
--  Average length of hospital stay is about 10days
--  Commonest insulin used is subcutaneous soluble insulin
- 10.Commonest type of insulin therapy used
- 11. Any relation between any of the above with outcome of management.
+
 
 
 ### Reccomendations
+
+- Compliance should be encouraged even among patients without complications
+- More health programs should be targeted towards the prevention of Type 2 Diabetes
+- Health insurance ownership is low and more patients should be targeted to own health insurance packages
+
+
+
 ### Limitations
+Age was grouped into ypung and old to ease analysis with 'young' being all patients with ages 50 and below and 'old' being all patients above 50years.
+Duration of diabetes was also grouped into three less than 5years, 5 - 15years and 15 years and above.
+
+
 ### References
  
