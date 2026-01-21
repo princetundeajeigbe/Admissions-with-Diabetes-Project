@@ -90,6 +90,23 @@ Duration of DM = if('jUTH DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes]<6, "<
 ### Results and Findings
 The analysis results are summarised as follows:
 
+- A total number of 33 patients having diabetes were admitted within the time frame of which 21 were women (64%) and 12 men (36%).
+- 11 patients were aged less than less than 50 years (33%) while 22(64%) were 50years and above.
+- Type 2 diabetes was more common amongst the patient with only one patient presenting with Type 1 diabetes (about 3%).
+- Although only one patient presented with Type 1 diabetes and she was a woman. 
+- Amongst the selected complications (hypertension, previous stroke, chronic kidney disease and heart failure) hypertension was the commonest complication found amongst 24 patients (73%). All patients with any other complication had hypertension.
+- Only 1 patient had CKD. A 55years old man. No insulin or Oral antidiabetic drug was used for his management.
+- 2 patients had heart failure. One of which also has had a previous stroke. They were aged over 50years.
+- Five patients have had a previous stroke.
+- Average length of hospital stay is about 10days for all the patients seen.
+- 13 out of the 33 patients (39%) do not use Oral antidiabetic drugs and use only insulin. They all had Type 2 DM. 7 of this group had only hypertension and one had CKD and hypertension. They also spent an average of 9 days on admission. All 3 mortalities were from this group of patients though.
+-  The most common Oral antidiabetic drug used is Metformin and sulfonylureas. Used alone in 1 patient, used with Lantus in another. But it is used in combination with soluble insulin in about 5 patients.  
+- The next common practice is the use of Metformin alone with soluble insulin (used in 5 patients) or premix insulin (1 patient).
+-  Commonest insulin used is subcutaneous soluble insulin
+- The use of soluble insulin is the commonest insulin intervention used in 28 out of the 33 patients (85%). Often as the only insulin intervention (26 out of the 28times/93%) or used initially and then substituted with premix insulin (2 out of the 28 times/7%)
+- When a patient receives soluble insulin and later has to be on premix insulin, their average length of hospital stay rises to about 14 days and above. An at least 40% increase in  length of hospital stay.
+
+
 
 
 ### Reccomendations
