@@ -118,9 +118,11 @@ The analysis results are summarised as follows:
 
 
 ### Limitations
-Age was grouped into ypung and old to ease analysis with 'young' being all patients with ages 50 and below and 'old' being all patients above 50years.
+Age was grouped into young and old to ease analysis with 'young' being all patients with ages 50 and below and 'old' being all patients above 50years.
 Duration of diabetes was also grouped into three less than 5years, 5 - 15years and 15 years and above.
 
 
 ### References
- 
+- DR Adebayo, Dr Zumshok and Dr Agbaste DM research questionnaires. 
+ - Alex the Analyst data analysis bootcamp
+ - Irene Nafula github you tube tutourials
