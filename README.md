@@ -124,6 +124,6 @@ Duration of diabetes was also grouped into three less than 5years, 5 - 15years a
 
 
 ### References
-- DR Adebayo, Dr Zumshok and Dr Agbaste DM research questionnaires. 
- - Alex the Analyst data analysis bootcamp
- - Irene Nafula github you tube tutourials
+- Excel from the Beginning Shad Sluiter
+- Alex the Analyst data analysis bootcamp
+- Irene Nafula github you tube tutourials
