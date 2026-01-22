@@ -105,6 +105,7 @@ The analysis results are summarised as follows:
 -  Commonest insulin used is subcutaneous soluble insulin
 - The use of soluble insulin is the commonest insulin intervention used in 28 out of the 33 patients (85%). Often as the only insulin intervention (26 out of the 28times/93%) or used initially and then substituted with premix insulin (2 out of the 28 times/7%)
 - When a patient receives soluble insulin and later has to be on premix insulin, their average length of hospital stay rises to about 14 days and above. An at least 40% increase in  length of hospital stay.
+- only 3 out of the total 33 patients (9%) have health insurance. 
 
 
 
@@ -113,7 +114,7 @@ The analysis results are summarised as follows:
 
 - Compliance should be encouraged even among patients without complications
 - More health programs should be targeted towards the prevention of Type 2 Diabetes
-- Health insurance ownership is low and more patients should be targeted to own health insurance packages
+- Health insurance ownership is low and more patients should be targeted to own health insurance packages to improve affordability of Healthcare. 
 
 
 
