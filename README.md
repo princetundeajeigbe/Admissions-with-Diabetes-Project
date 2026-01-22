@@ -50,18 +50,19 @@ In the initial data preparation stage, the following steps where carried out:
 Some interesting codes worked with include
 
 ```Excel
-= if(A2<46,"young",if(A2>64,">very_old","elderly"))
+=IF(X2="NA","NA",IF(X2="Unrecordably High","Unrecordably High", IF(X2>11.1,"Hyperglycaemia", IF(X2<3.9,"Hypoglycaemia","Normal"))))
 ```
 
 ```sql
-UPDATE Table1
-SET HospStayLength = 1
-WHERE HospStayLength = 337;
+SELECT sex, medicationAdherence, count(sex)
+ FROM `my dm project`.`my dm project clean data csv`
+group by sex,medicationAdherence
+order by 1;
 ```
 
 ```sql
-ALTER TABLE Table1
-DROP COLUMN interventionInsulinTypesOther;
+Age_group, Diabetes_Type, Count(Age_group) FROM `my dm project`.`my dm project clean data csv`
+group by Age_group, Diabetes_Type;
 ```
 
 ```sql
@@ -77,13 +78,12 @@ GROUP BY interventionInsulinTypes;
 ```
 
 ```sql
-SELECT * 
-WHERE interventionInsulinTypes
-LIKE 'OTHERS';
+SELECT Duration_Of_Diagnosis, Hypertension, CKD, Previous_Stroke, Heart_Failure FROM `my dm project`.`my dm project clean data csv`
+order by 1,2,3,4,5 ;
 ```
 
 ```PowerBi
-Duration of DM = if('jUTH DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes]<6, "<6yrs", if('jUTH DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes] >14, ">14years","5_to_14"))
+Duration of DM = if('DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes]<5, "<5yrs", if('DM RESEARCH ANALYSSIS TABLE'[durationOfDiabetes] >14, ">14years","5_to_14"))
 ```
 
 
